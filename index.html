@@ -37,7 +37,7 @@
                     </div>
                     <div class="prompt-actions">
                         <div class="select-wrapper">
-                            <select class="custom-select" required>
+                            <select class="custom-select" id="model-select" required>
                                 <option value="" selected disabled>Select Model</option>
                                 <option value="black-forest-labs/FLUX.1-dev">Flux.1-Dev</option>
                                 <option value="black-forest-labs/FLUX.1-schnell">Flux.1-Schnell</option>
@@ -47,7 +47,7 @@
                             </select>
                         </div>
                         <div class="select-wrapper">
-                            <select class="custom-select" required>
+                            <select class="custom-select" id="image-count-select" required>
                                 <option value="" selected disabled>Image Count</option>
                                 <option value="1">1 Image</option>
                                 <option value="2">2 Images</option>
@@ -56,7 +56,7 @@
                             </select>
                         </div>
                         <div class="select-wrapper">
-                            <select class="custom-select" required>
+                            <select class="custom-select" id="aspect-ratio-select" required>
                                 <option value="" selected disabled>Aspect Ratio</option>
                                 <option value="1:1">Square (1:1)</option>
                                 <option value="16:9">Landscape (16:9)</option>
@@ -69,18 +69,76 @@
                         </button>
                     </div>
                 </div>
+
+                <!-- Gallery Grid Container -->
+                <div class="gallery-grid">
+                    <!-- Image Card 1 -->
+                    <!--    <div class="img-card">
+                        <div class="status-container">
+                            <span class="status-text">Processing...</span>
+                        </div>
+                        <img src="cat.jpg" alt="Generated image" class="result-img" loading="lazy">
+                        <div class="img-overlay">
+                            <button class="btn-download" title="Download">
+                                <i class="fas fa-download"></i>
+                            </button>
+                            <button class="btn-copy" title="Copy to clipboard">
+                                <i class="far fa-copy"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    
+                    <div class="img-card">
+                        <img src="cat.jpg" alt="Generated image" class="result-img" loading="lazy">
+                        <div class="img-overlay">
+                            <button class="btn-download" title="Download">
+                                <i class="fas fa-download"></i>
+                            </button>
+                            <button class="btn-copy" title="Copy to clipboard">
+                                <i class="far fa-copy"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    
+                    <div class="img-card">
+                        <img src="cat.jpg" alt="Generated image" class="result-img" loading="lazy">
+                        <div class="img-overlay">
+                            <button class="btn-download" title="Download">
+                                <i class="fas fa-download"></i>
+                            </button>
+                            <button class="btn-copy" title="Copy to clipboard">
+                                <i class="far fa-copy"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    
+                    <div class="img-card">
+                        <img src="cat.jpg" alt="Generated image" class="result-img" loading="lazy">
+                        <div class="img-overlay">
+                            <button class="btn-download" title="Download">
+                                <i class="fas fa-download"></i>
+                            </button>
+                            <button class="btn-copy" title="Copy to clipboard">
+                                <i class="far fa-copy"></i>
+                            </button>
+                        </div>
+                    </div> --> 
+                </div>
+
+
             </form>
         </div>
     </div>
-     
-
-    <!--prompt actions/buttons-->
+            
+            <!-- Gallery Grid for Generated Images -->
+            
     
-        
-        
-    </div>
     <footer>
-        <p>&copy; 2025 My Website. All rights reserved.</p>
+        <p>&copy; 2025 AI Image Generator. All rights reserved.</p>
     </footer>
+    <script src="script.js"></script>
 </body>
 </html>
