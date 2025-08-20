@@ -11,7 +11,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const aspectRatioSelect = document.querySelector('#aspect-ratio-select');
     const galleryGrid = document.querySelector('.gallery-grid');
 
-    const API_KEY = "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"; // Hugging Face API key
+    const API_KEY = ""; // Hugging Face API key
     const baseSize = 512; // Add a base size for scaling
 
     // Example prompts for random prompt button
@@ -72,19 +72,9 @@ document.addEventListener('DOMContentLoaded', () => {
         return { width: calculatedWidth, height: calculatedHeight };
     };
 
-    // Validate model name format
-    const validateModelName = (modelName) => {
-        // Basic validation for model name format
-        if (!modelName || typeof modelName !== 'string' || !modelName.includes('/')) {
-            throw new Error('Invalid model name format. Expected format: organization/model-name');
-        }
-        return modelName.trim();
-    };
-
     // Image Generation Function
     const generateImages = async (selectedModel, imageCount, aspectRatio, prompt) => {
-        const validatedModel = validateModelName(selectedModel);
-        const MODEL_URL = `https://api-inference.huggingface.co/models/${validatedModel}`;
+        const MODEL_URL = `https://api-inference.huggingface.co/models/${selectedModel}`;
         const { width, height } = getImagesDimensions(aspectRatio);
 
         const imagePromises = Array.from({ length: imageCount }, async (_, i) => {
@@ -119,18 +109,12 @@ document.addEventListener('DOMContentLoaded', () => {
                 });
 
                 if (!response.ok) {
-                    let errorMessage = `Failed to generate image (HTTP ${response.status})`;
+                    let errorMessage = 'Failed to generate image';
                     try {
                         const errorData = await response.json();
-                        if (errorData.estimated_time) {
-                            errorMessage += `\nModel is loading. Try again in ${Math.ceil(errorData.estimated_time)} seconds.`;
-                        } else if (response.status === 404) {
-                            errorMessage = `Model '${validatedModel}' not found or not accessible.\nPlease check the model name and your API key permissions.`;
-                        } else {
-                            errorMessage = errorData.error || errorData.message || errorMessage;
-                        }
+                        errorMessage = errorData.error || errorMessage;
                     } catch (e) {
-                        errorMessage += `: ${response.statusText || 'Unknown error'}`;
+                        errorMessage = `HTTP ${response.status}: ${response.statusText}`;
                     }
                     throw new Error(errorMessage);
                 }
