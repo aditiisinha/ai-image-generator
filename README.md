@@ -60,7 +60,7 @@ const API_TOKEN = 'your_huggingface_api_key'
 https://github.com/aditiisinha/ai-image-generator/blob/main/Screenshot1.png
 
  🎨 Style and Resolution Controls
-![Screenshot 2](./screenshot2.png)
+![Screenshot2](./screenshot2.png)
 
 💾 Download & Copy Features
-![Screenshot 3](./screenshot3.png)
+![Screenshot3](./screenshot3.png)
