@@ -58,6 +58,7 @@ const API_TOKEN = 'your_huggingface_api_key'
 
  🖼️ Prompt Input and Result
 ![Screenshot 1](./screenshot1.png)
+Screenshot1.png
 
  🎨 Style and Resolution Controls
 ![Screenshot 2](./screenshot2.png)
