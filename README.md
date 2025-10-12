@@ -14,7 +14,8 @@ DreamCanvas is a lightweight, web-based AI image generator that transforms text 
  📸 Demo
 
 > Live Demo:https://ai-image-generator-gamma-five.vercel.app/
-> _![Demo Screenshot](demo-screenshot.png)_
+>
+> 
 
  ⚙️ Tech Stack
 Frontend: HTML, CSS (responsive design), JavaScript (vanilla)
@@ -35,6 +36,7 @@ https://huggingface.co/inference-api
 1. Clone the repository:
 
 git clone https://github.com/your-username/dreamcanvas.git
+
 cd dreamcanvas
 
 2. Open index.html in your browser.
@@ -43,4 +45,5 @@ Add your Hugging Face API key in the JavaScript file:
 
 3.
 Copy code
+
 const API_TOKEN = 'your_huggingface_api_key';
