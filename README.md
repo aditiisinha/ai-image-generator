@@ -18,16 +18,22 @@ DreamCanvas is a lightweight, web-based AI image generator that transforms text 
 > 
 
  ⚙️ Tech Stack
-Frontend: HTML, CSS (responsive design), JavaScript (vanilla)
+Frontend: HTML, CSS (responsive design), JavaScript 
+
 API: Hugging Face Inference API:
+
 https://huggingface.co/
+
 https://huggingface.co/inference-api
 
 🧪 How It Works
 
 1. User enters a text prompt.
+
 2. The app sends the prompt to Hugging Face’s image generation model via their API.
+
 3. The generated image is displayed on the page.
+
 4. Users can download the image or copy it to the clipboard with a single click.
 
 
@@ -46,4 +52,15 @@ Add your Hugging Face API key in the JavaScript file:
 3.
 Copy code
 
-const API_TOKEN = 'your_huggingface_api_key';
+const API_TOKEN = 'your_huggingface_api_key'
+
+4.📷 Screenshots
+
+ 🖼️ Prompt Input and Result
+![Screenshot 1](./screenshot1.png)
+
+ 🎨 Style and Resolution Controls
+![Screenshot 2](./screenshot2.png)
+
+💾 Download & Copy Features
+![Screenshot 3](./screenshot3.png)
