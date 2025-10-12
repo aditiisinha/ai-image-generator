@@ -57,8 +57,7 @@ const API_TOKEN = 'your_huggingface_api_key'
 4.📷 Screenshots
 
  🖼️ Prompt Input and Result
-![Screenshot 1](./screenshot1.png)
-Screenshot1.png
+https://github.com/aditiisinha/ai-image-generator/blob/main/Screenshot1.png
 
  🎨 Style and Resolution Controls
 ![Screenshot 2](./screenshot2.png)
